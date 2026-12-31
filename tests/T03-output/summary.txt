@@ -1,0 +1,10 @@
+input_rows: 4
+duplicates_removed: 0
+quarantined_rows: 4
+accepted_rows: 0
+reconciled: True
+accepted_returned_rows: 0
+gross_revenue_non_returned: 0
+reason[invalid date]: 1
+reason[order_id repeated (check the other rows)]: 2
+reason[quantity must be a positive whole number]: 1

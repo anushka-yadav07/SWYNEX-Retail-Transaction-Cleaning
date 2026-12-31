@@ -1,0 +1,51 @@
+source_line,order_id,action,detail
+6,ORD-0164,standardised,category: 'home ' -> 'Home'
+61,ORD-0004,removed_duplicate,exact copy of line 44
+70,ORD-0141,standardised,category: 'home ' -> 'Home'
+138,ORD-0013,removed_duplicate,exact copy of line 74
+139,ORD-0002,removed_duplicate,exact copy of line 90
+165,ORD-0118,standardised,category: 'office ' -> 'Office'
+189,ORD-0001,removed_duplicate,exact copy of line 135
+200,ORD-0003,standardised,category: 'electronics ' -> 'Electronics'
+208,ORD-0003,removed_duplicate,exact copy of line 200
+229,ORD-0007,removed_duplicate,exact copy of line 79
+235,ORD-0016,removed_duplicate,exact copy of line 128
+241,ORD-0024,removed_duplicate,exact copy of line 99
+277,ORD-0011,removed_duplicate,exact copy of line 98
+315,ORD-0012,removed_duplicate,exact copy of line 40
+317,ORD-0009,removed_duplicate,exact copy of line 122
+320,ORD-0026,standardised,category: 'accessories ' -> 'Accessories'
+329,ORD-0008,removed_duplicate,exact copy of line 27
+357,ORD-0019,removed_duplicate,exact copy of line 52
+381,ORD-0049,standardised,category: 'home ' -> 'Home'
+384,ORD-0018,removed_duplicate,exact copy of line 78
+398,ORD-0072,standardised,category: 'home ' -> 'Home'
+401,ORD-0022,removed_duplicate,exact copy of line 238
+402,ORD-0021,removed_duplicate,exact copy of line 325
+432,ORD-0006,removed_duplicate,exact copy of line 28
+453,ORD-0025,removed_duplicate,exact copy of line 319
+465,ORD-0005,removed_duplicate,exact copy of line 377
+467,ORD-0014,removed_duplicate,exact copy of line 14
+469,ORD-0023,removed_duplicate,exact copy of line 446
+472,ORD-0010,removed_duplicate,exact copy of line 454
+480,ORD-0020,removed_duplicate,exact copy of line 197
+496,ORD-0095,standardised,category: 'home ' -> 'Home'
+503,ORD-0015,removed_duplicate,exact copy of line 3
+525,ORD-0017,removed_duplicate,exact copy of line 489
+38,ORD-0149,quarantined,missing unit_price
+78,ORD-0018,quarantined,invalid date
+85,ORD-0137,quarantined,invalid date
+90,ORD-0002,quarantined,missing unit_price
+103,ORD-0065,quarantined,missing unit_price
+113,ORD-0154,quarantined,invalid date
+123,ORD-0069,quarantined,invalid date
+135,ORD-0001,quarantined,invalid date
+147,ORD-0035,quarantined,invalid date
+205,ORD-0052,quarantined,invalid date
+220,ORD-0044,quarantined,missing unit_price
+258,ORD-0086,quarantined,invalid date; missing unit_price
+354,ORD-0103,quarantined,invalid date
+371,ORD-0128,quarantined,missing unit_price
+392,ORD-0107,quarantined,missing unit_price
+409,ORD-0120,quarantined,invalid date
+446,ORD-0023,quarantined,missing unit_price

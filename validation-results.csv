@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Exit 0; 525 input = 25 duplicates + 17 quarantined + 483 accepted,exit 0; input_rows: 525; duplicates_removed: 25; quarantined_rows: 17; accepted_rows: 483; reconciled: True; accepted_returned_rows: 39; gross_revenue_non_returned: 699180; reason[invalid date]: 10; reason[missing unit_price]: 8,PASS,tests/T01-log.txt
+T02,Missing or empty input,Non-zero exit with 'no data rows' error,exit 1; ERROR: input file has no data rows,PASS,tests/T02-log.txt
+T03,Constraint violation,"Negative quantity, impossible date and conflicting duplicate ID rows all quarantined; 0 accepted",exit 0; input_rows: 4; duplicates_removed: 0; quarantined_rows: 4; accepted_rows: 0; reconciled: True; accepted_returned_rows: 0; gross_revenue_non_returned: 0; reason[invalid date]: 1; reason[order_id repeated (check the other rows)]: 2; reason[quantity must be a positive whole number]: 1,PASS,tests/T03-log.txt

@@ -1,0 +1,2 @@
+exit_code: 1
+ERROR: input file has no data rows

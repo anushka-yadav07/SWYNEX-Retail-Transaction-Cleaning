@@ -1,0 +1,10 @@
+exit_code: 0
+input_rows: 525
+duplicates_removed: 25
+quarantined_rows: 17
+accepted_rows: 483
+reconciled: True
+accepted_returned_rows: 39
+gross_revenue_non_returned: 699180
+reason[invalid date]: 10
+reason[missing unit_price]: 8
